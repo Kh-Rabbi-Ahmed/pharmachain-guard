@@ -20,7 +20,7 @@ authors:
   - family-names: Das
     given-names: Shila
 license: MIT
-repository-code: "https://github.com/OWNER/pharmachain-guard"
+repository-code: "https://github.com/Kh-Rabbi-Ahmed/pharmachain-guard.git"
 keywords:
   - supply chain
   - conformal prediction
