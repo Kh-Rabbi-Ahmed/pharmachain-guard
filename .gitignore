@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+results_scms/
+results_scms.zip
+results_extra/
+results_revision/
+data/*.csv
+data/*.zip
+dataset/
+.DS_Store
+results/smoke/

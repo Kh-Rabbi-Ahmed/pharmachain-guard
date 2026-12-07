@@ -1,0 +1,61 @@
+{
+ "config": {
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "seeds_stat": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "K": 10,
+  "WIN_days": 180,
+  "max_epochs": 100,
+  "patience": 10,
+  "batch": 128,
+  "quick": false,
+  "n_boot": 2000
+ },
+ "data": {
+  "rows_in_file": 10324
+ },
+ "base_split": {
+  "train": 5908,
+  "val": 1648,
+  "test": 2065
+ },
+ "hardware": {
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "cpu_count": 2,
+  "ram_total": "12Gi",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "xgboost": "3.4.1",
+  "sklearn": "1.6.1",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+ },
+ "finished": true
+}

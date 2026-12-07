@@ -1,0 +1,11 @@
+{
+ "lines": 10324,
+ "distinct_po_ids": 6233,
+ "po_missing_or_unknown_lines": 0,
+ "max_lines_per_po": 67,
+ "median_lines_per_po": 1.0,
+ "share_lines_in_multiline_po": 0.5602479659046881,
+ "po_with_lines_in_more_than_one_partition": 0,
+ "lines_in_those_po": 0,
+ "po_with_more_than_one_distinct_order_date": 1
+}

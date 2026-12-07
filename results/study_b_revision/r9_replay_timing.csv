@@ -1,0 +1,3 @@
+model,n_records,commit_us_per_record,chain_verify_us_per_record,replay_us_per_record_incl_interval_prob,clean_chain_ok,clean_replay_flags
+PharmaChain-Guard (full),2065,129.0192300242797,10.530027118536163,110.94943099276016,True,0
+XGBoost + history,2065,125.80507602921058,10.599981598086293,87.53914576283567,True,0

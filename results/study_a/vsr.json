@@ -1,0 +1,37 @@
+{
+ "n": 4700,
+ "model_params": 36481,
+ "record_build_us": 34.319352765951024,
+ "commit_us": 4.629673617019529,
+ "chain_verify_us": 4.4083306382990095,
+ "replay_us": 14.400107446808182,
+ "replay_false_alerts": 0,
+ "chain_false_alerts": 0,
+ "record_bytes": 244,
+ "infer_us_per_sample": 16.758300781294366,
+ "tests": {
+  "S1_alter_score": [
+   300,
+   300,
+   300
+  ],
+  "S2_alter_score_and_recompute_chain": [
+   0,
+   300,
+   300
+  ],
+  "S3_poison_input": [
+   0,
+   0,
+   300
+  ],
+  "S4_modify_model": [
+   0,
+   0,
+   50
+  ],
+  "S4_trials": 50,
+  "trials_per_test": 300
+ },
+ "calibration_q_days": 3.3036487102508545
+}

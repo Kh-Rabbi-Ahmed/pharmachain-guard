@@ -1,0 +1,77 @@
+{
+ "n_rows": 31300,
+ "n_routes": 50,
+ "n_weeks": 626,
+ "n_countries": 10,
+ "n_edges": 31,
+ "date_min": "2015-01-04",
+ "date_max": "2026-12-27",
+ "split_dates": {
+  "train_start": "2015-03-08",
+  "val_start": "2023-05-28",
+  "test_start": "2025-03-16"
+ },
+ "n_split": {
+  "train": 21450,
+  "val": 4700,
+  "test": 4700
+ },
+ "status_overall": {
+  "Delayed": 0.6402,
+  "Normal": 0.3279,
+  "Disrupted": 0.0319
+ },
+ "disrupted_prev": {
+  "train": 0.025268064811825752,
+  "val": 0.021063830703496933,
+  "test": 0.073829784989357
+ },
+ "delay_mean_sd": {
+  "train": [
+   6.278158664703369,
+   2.8808388710021973
+  ],
+  "val": [
+   6.259861469268799,
+   2.8716604709625244
+  ],
+  "test": [
+   6.971131324768066,
+   3.341050386428833
+  ]
+ },
+ "delay_thresholds": {
+  "normal_max": 4.995000000000001,
+  "delayed_min": 5.0,
+  "delayed_max": 11.99,
+  "disrupted_min": 12.0
+ },
+ "corr_container_geo": {
+  "weeks_0_532": -0.9999999701372327,
+  "weeks_532_626": -0.9300764430784261
+ },
+ "autocorr_delay_lag1": 0.025001219700662665,
+ "transition": {
+  "Delayed": {
+   "Delayed": 0.644,
+   "Disrupted": 0.601,
+   "Normal": 0.636
+  },
+  "Disrupted": {
+   "Delayed": 0.031,
+   "Disrupted": 0.073,
+   "Normal": 0.029
+  },
+  "Normal": {
+   "Delayed": 0.324,
+   "Disrupted": 0.326,
+   "Normal": 0.335
+  }
+ },
+ "route_S_range": [
+  49.59198482428115,
+  51.293300319488814
+ ],
+ "route_S_sd": 0.40429122933894807,
+ "corr_route_S_delay": 0.6263745697116269
+}

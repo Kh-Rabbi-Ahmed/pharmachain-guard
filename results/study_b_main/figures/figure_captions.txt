@@ -1,0 +1,19 @@
+fig1_data_overview: Overview of the SCMS delivery data. (a) Shipments per order month by split; training rows whose outcome arrives after the split date are purged. (b) Distribution of delivery delay relative to the scheduled date. (c,d) Share of late deliveries by shipment mode and product group (n = number of shipments).
+
+fig2_entity_graph: Entity graph of the relational module, built from training shipments only. Nodes are destination countries, vendors and manufacturing sites (size = number of shipments); edges link entities that appear in the same shipment (width = number of shipments). Only the most frequent entities are drawn.
+
+fig3_model_comparison: Test-set comparison of all models over five seeds (mean and standard deviation; small dots are individual seeds). The dotted line in (b) is the prevalence of late deliveries, i.e. the PR-AUC of a constant predictor.
+
+fig4_ablation: Ablation of the analytical modules over five seeds. Boxes show the interquartile range, dots individual seeds, and p-values are Welch t-tests against the full model.
+
+fig5_prediction_quality: Prediction quality on the test period (seed 0). (a) Predicted versus observed delivery delay for the full model. (b) Residual distributions of the full model and the XGBoost model with history features. (c,d) Precision-recall and ROC curves for late-delivery classification; the dotted line in (c) is the prevalence.
+
+fig6_calibration: Calibrated uncertainty under temporal shift (full model). (a) Reliability diagram of the raw class-weighted score, static Platt scaling and rolling recalibration. (b) Quarterly late share and mean predicted probability. (c) Quarterly coverage of nominal 90% conformal intervals, calibrated once (static) or on a rolling window. (d) Overall test coverage averaged over five seeds; dashed lines are the nominal levels.
+
+fig7_verifiable_scoring: Verifiable scoring record. (a) Number of tampering trials detected by hash-chain verification, chain verification against an anchored head digest, and replay of the score. (b) Measured time per record.
+
+fig8_leakage_sensitivity: Effect of adding variables that are known only after shipment (weight, freight cost, insurance) to the order-time inputs. Bars show test performance (mean and standard deviation over five seeds).
+
+fig9_feature_group_importance: Permutation importance of input blocks for the full model on the test period (five repetitions). Orange bars are the relational (graph) and temporal (vendor history) inputs of PharmaChain-Guard.
+
+fig10_dscsa_checks: DSCSA-oriented completeness checks on analog fields. Green bars: share of shipments whose record contains the field group. Hatched bars: DSCSA transaction-information elements that do not exist in this dataset and therefore cannot be tested. A pass is not a legal determination of compliance.

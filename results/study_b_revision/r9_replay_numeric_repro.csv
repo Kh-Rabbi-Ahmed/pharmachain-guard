@@ -1,0 +1,5 @@
+model,comparison,max_abs_diff_days,tolerance_days,within_tolerance
+full,"float32, 4 threads vs float32, 1 thread",3.814697265625e-06,0.001,True
+full,"float32, 4 threads vs float64, 4 threads",5.217050961903169e-06,0.001,True
+full,"float32, 4 threads vs float64, 1 thread",5.217050961903169e-06,0.001,True
+xgb_hist,n_jobs=-1 vs n_jobs=1,0.0,0.001,True

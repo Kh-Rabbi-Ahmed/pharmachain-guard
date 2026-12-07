@@ -1,0 +1,24 @@
+{
+ "hardware": {
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "cpu_count": 2,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "torch": "2.14.1+cpu",
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+ },
+ "quick": false,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "MAXEP": 60,
+ "PAT": 8,
+ "data_dir": "/kaggle/input/global-supply-chain-disruption-dataset-20152026"
+}

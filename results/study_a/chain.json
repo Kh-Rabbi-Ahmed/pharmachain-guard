@@ -1,0 +1,15 @@
+{
+ "n_records": 31300,
+ "commit_total_s": 0.047281440000006114,
+ "commit_us_per_record_mean": 1.4206912145602282,
+ "commit_us_p95": 0.8739998520468362,
+ "commit_records_per_s": 661993.3741441875,
+ "verify_total_s": 0.03437325400000191,
+ "verify_us_per_record": 1.0981870287540545,
+ "verify_records_per_s": 910591.7059815828,
+ "false_alerts_on_untampered": 0,
+ "tamper_trials": 300,
+ "tamper_detected": 300,
+ "tamper_localised_exactly": 300,
+ "single_record_check_us": 4.771264600003633
+}

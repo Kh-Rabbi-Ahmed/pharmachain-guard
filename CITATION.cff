@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: "PharmaChain-Guard: Calibrated Uncertainty and Hash-Chained Auditing for Pharmaceutical Supply Chain Risk Scoring"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Ahmed
+    given-names: Edris
+  - family-names: Sarker
+    given-names: Babul
+  - family-names: Ahmed
+    given-names: Khandakar Rabbi
+    email: khandakarrabbiahmed@gmail.com
+  - family-names: Saha
+    given-names: Ranjan Kumer
+  - family-names: Molla
+    given-names: Shahadat
+  - family-names: Fayaz
+    given-names: Fahim
+  - family-names: Das
+    given-names: Shila
+license: MIT
+repository-code: "https://github.com/OWNER/pharmachain-guard"
+keywords:
+  - supply chain
+  - conformal prediction
+  - hash chain
+  - graph neural network

@@ -1,0 +1,17 @@
+model,scenario,n_records_affected,chain_alone_detects,anchored_head_detects,replay_flags_affected,replay_false_flags
+PharmaChain-Guard (full),edit score (chain not recomputed),207,True,True,207,0
+PharmaChain-Guard (full),edit score and recompute chain,207,False,True,207,0
+PharmaChain-Guard (full),edit interval bound and recompute chain,207,False,True,207,0
+PharmaChain-Guard (full),edit probability and recompute chain,207,False,True,207,0
+PharmaChain-Guard (full),"poisoned inputs, log untouched",207,False,False,207,0
+PharmaChain-Guard (full),"altered model weights, log untouched",2065,False,False,2065,0
+PharmaChain-Guard (full),"altered calibration state, log untouched",2065,False,False,2065,0
+PharmaChain-Guard (full),truncation of the last 10% of records,207,False,True,0,0
+XGBoost + history,edit score (chain not recomputed),207,True,True,207,0
+XGBoost + history,edit score and recompute chain,207,False,True,207,0
+XGBoost + history,edit interval bound and recompute chain,207,False,True,207,0
+XGBoost + history,edit probability and recompute chain,207,False,True,207,0
+XGBoost + history,"poisoned inputs, log untouched",207,False,False,207,0
+XGBoost + history,"altered model weights, log untouched",2065,False,False,2065,0
+XGBoost + history,"altered calibration state, log untouched",2065,False,False,2065,0
+XGBoost + history,truncation of the last 10% of records,207,False,True,0,0
